@@ -10,6 +10,7 @@ Battleship is a war-themed board game for two players, where opponents try to gu
 
 ## 3. Game Screens and Flow
 ![](https://a.fsdn.com/con/app/proj/battleshipp/screenshots/2nd.PNG/max/max/1)
+https://user-images.githubusercontent.com/55644095/65673222-058a6300-e07d-11e9-8c16-7fc14ec86aea.png
 
 ## 4. User Interface
 
