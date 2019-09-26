@@ -9,6 +9,7 @@ Our team members are: Tan Yan Ting, Eric Kong and Ricky Su
 Battleship is a war-themed board game for two players, where opponents try to guess the location of the other's various ships. Players take turns calling out row and column coordinates on the other player's grid in an attempt to identify a square that contains a ship. The goal of the game is to sink all of the opponent's ships by correctly guessing their location on the grid. 
 
 ## 3. Game Screens and Flow
+![](http://www.fileflash.com/graphics/screens/battleship__java_5_installed_-15243.jpg)
 
 ## 4. User Interface
 
