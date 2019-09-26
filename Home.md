@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+# Welcome to the Battleship wiki!
