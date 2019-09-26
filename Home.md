@@ -28,5 +28,5 @@ The rule of playing the battleship game
 
 ## 6. Assets:
 https://www.youtube.com/watch?v=Ruwoj_qzCLA  (explosion sound)
-https://www.pond5.com/sound-effect/67023102/boats-marine-battle-battleship-turret-motor-turn-4-5-gun-tur.html(gun turn)
-https://www.pond5.com/sound-effect/67023081/boats-marine-battle-battleship-knob-int-turret-5-stuttery-qu.html(battle sound)
+https://www.pond5.com/sound-effect/67023102/boats-marine-battle-battleship-turret-motor-turn-4-5-gun-tur.html (gun turn)
+https://www.pond5.com/sound-effect/67023081/boats-marine-battle-battleship-knob-int-turret-5-stuttery-qu.html (battle sound)
