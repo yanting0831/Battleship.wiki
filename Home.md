@@ -32,3 +32,13 @@ https://www.youtube.com/watch?v=Ruwoj_qzCLA  (explosion sound)
 https://www.pond5.com/sound-effect/67023102/boats-marine-battle-battleship-turret-motor-turn-4-5-gun-tur.html (gun turn)
 
 https://www.pond5.com/sound-effect/67023081/boats-marine-battle-battleship-knob-int-turret-5-stuttery-qu.html (battle sound)
+
+![](https://user-images.githubusercontent.com/55644095/65674719-9feba600-e07f-11e9-82b8-4f9a5ad1196b.png)
+![](https://user-images.githubusercontent.com/55644095/65674701-9b26f200-e07f-11e9-826d-7cfdf610265f.png)
+![](https://user-images.githubusercontent.com/55644095/65674673-8ea29980-e07f-11e9-8730-e69c2308ef82.png)
+![](https://user-images.githubusercontent.com/55644095/65674672-8e0a0300-e07f-11e9-84ed-f35221b2e77d.png)
+![](https://user-images.githubusercontent.com/55644095/65674670-8e0a0300-e07f-11e9-9e58-b431a9ac4f33.png)
+![](https://user-images.githubusercontent.com/55644095/65674668-8e0a0300-e07f-11e9-83ed-54bcb17d7e8d.png)
+![](https://user-images.githubusercontent.com/55644095/65674666-8d716c80-e07f-11e9-9776-3d5ce80cc1b9.png)
+![](https://user-images.githubusercontent.com/55644095/65674665-8d716c80-e07f-11e9-8a8f-5a5b55048529.png)
+![](https://user-images.githubusercontent.com/55644095/65674664-8d716c80-e07f-11e9-90a2-0f664e796ba5.png)
