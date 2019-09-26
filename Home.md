@@ -27,4 +27,4 @@ The rule of playing the battleship game
   
 
 ## 6. Assets:
-
+https://www.youtube.com/watch?v=Ruwoj_qzCLA
