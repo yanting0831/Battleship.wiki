@@ -1,7 +1,7 @@
 # Welcome to the Battleship wiki!
 
 ## 1. Teams
-Game Name: Battleship<br/>
+Game Name: Battleship\
 Our team members are: Tan Yan Ting, Eric Kong and Ricky Su
 <image-url>
 
