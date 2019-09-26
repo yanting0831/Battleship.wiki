@@ -1,4 +1,18 @@
 # Welcome to the Battleship wiki!
 
-## 1 . Our team members are:
-![](https://user-images.githubusercontent.com/55650800/65669853-da9d1080-e076-11e9-81b8-49e241bbf821.jpg)
+## 1. Teams
+Game Name: Battleship
+Our team members are: Tan Yan Ting, Eric Kong and Ricky Su
+<image-url>
+
+## 2. Overview of the gameplay
+Battleship is a war-themed board game for two players, where opponents try to guess the location of the other's various ships. Players take turns calling out row and column coordinates on the other player's grid in an attempt to identify a square that contains a ship. The goal of the game is to sink all of the opponent's ships by correctly guessing their location on the grid. 
+
+## 3. Game Screens and Flow
+
+## 4. User Interface
+
+## 5. Gameplay
+
+## 6. Assets:
+
