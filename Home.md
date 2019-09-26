@@ -15,6 +15,12 @@ Battleship is a war-themed board game for two players, where opponents try to gu
 ## 4. User Interface
 
 ## 5. Gameplay
+The rule of playing the battleship game 
+1. Both player have to fire five shot at the same time.
+2. After that, the opponent need to announce about which and what ship that successfully hit.
+3. If every ship have been eliminated by one shot in your turn, the rules will changed.
+4. The opponent only announce the number if hits that made but not the which ship that successfully hit.
+  
 
 ## 6. Assets:
 
