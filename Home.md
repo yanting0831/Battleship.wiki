@@ -2,7 +2,7 @@
 
 ## 1. Teams
 Game Name: Battleship\
-Our team members are: Tan Yan Ting, Eric Kong and Ricky Su
+Our team members are: Yan Ting, Eric and Ricky 
 <image-url>
 
 ## 2. Overview of the gameplay
