@@ -1,5 +1,4 @@
 # Welcome to the Battleship wiki!
-![](https://github.com/yanting0831/Battleship/issues/url)
 
 # 1. Teams
 Game Name: Battleship\
