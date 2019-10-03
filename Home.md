@@ -1,6 +1,7 @@
 # Welcome to the Battleship wiki!
+![](https://github.com/yanting0831/Battleship/issues/url)
 
-## 1. Teams
+# 1. Teams
 Game Name: Battleship\
 Our team members are: Yan Ting, Eric and Ricky 
 ![](https://user-images.githubusercontent.com/55650800/65675834-6a47bc80-e081-11e9-8591-be61a55c5031.jpg)
