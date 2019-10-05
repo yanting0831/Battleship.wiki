@@ -1,4 +1,6 @@
 # Welcome to the Battleship wiki!
+The project is made for Swinburne Sarawak.
+![](http://www.swinburne.edu.my/openday/_assets/img/nav-swin-logo.png)
 
 # 1. Teams
 Game Name: Battleship\
