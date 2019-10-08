@@ -2,19 +2,19 @@
 ### AIHardPlayer : AIPlayer 
 AIHardPlayer is a type of player. This AI will know directions of ships. > When it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
 
-### Target 
+### Target() 
 Target allows the AI to know more things, for example the source of a shot target 
 
-### Location ShotAt 
+### Location ShotAt() 
 The target shot at.
 
-### Location Source 
+### Location Source() 
 The source that added this location as a target.
 
-### bool SameRow 
+### bool SameRow() 
 If source shot and shootat shot are on the same row then give a boolean true
  
-### bool SameColumn 
+### bool SameColumn() 
 If source shot and shootat shot are on the same column then give a boolean true
 
 ### enum AIStates 
