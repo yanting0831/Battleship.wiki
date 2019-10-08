@@ -1,8 +1,5 @@
-###**Functional Issues**
-* Game can be loaded but cannot be played.
-* UI mapping when selecting battleship's is very inaccurate. Positioning the battleships 3 grid units below from where clicked.
-* Music doesn't play during gameplay.
-* Play button doesn't work if ship selected.
-* Change ship orientation button doesn't work.
-* Only hard AI is working.
-* Player is able to select a grid more than once.
+**## List of the Functional Issue **
+**## 1. Error Message :When press the automatically position for the ship, it will have error message “ There is already a ship at [2,5]”**
+**## 2. Position Error : When move the ship to the position that we want, the ship will go to another position. **
+**## 3. Score Error : When we quit the game and re-enter the game, all the previous score lost.**
+**## 4. Rotation Error : The ship cannot rotate once click the rotate button.**
