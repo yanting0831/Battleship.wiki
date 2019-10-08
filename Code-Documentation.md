@@ -1,44 +1,54 @@
-## * AIHardPlayer.cs 
-     AIHardPlayer : AIPlayer 
-     AIHardPlayer is a type of player. This AI will know directions of ships. > When it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
+## AIHardPlayer.cs 
+### AIHardPlayer : AIPlayer 
+### AIHardPlayer is a type of player. This AI will know directions of ships. > When it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
 
-## * Target 
-     Target allows the AI to know more things, for example the source of a shot target 
-## * Location ShotAt 
+## Target 
+Target allows the AI to know more things, for example the source of a shot target 
+
+## Location ShotAt 
 The target shot at.
-## * Location Source 
+
+## Location Source 
 The source that added this location as a target.
+
 ## * bool SameRow 
-If source shot and shootat shot are on the same row then give a boolean true 
-## * bool SameColumn 
+If source shot and shootat shot are on the same row then give a boolean true
+ 
+## bool SameColumn 
 If source shot and shootat shot are on the same column then give a boolean true
-## * enum AIStates 
-## * Private enumarator for AI states. currently there are two states, the AI can be 
+
+## enum AIStates 
+Private enumarator for AI states. currently there are two states, the AI can be 
 searching for a ship, or if it has found a ship it will target the same ship
-## * GenerateCoords(ref int row, ref int column) 
+
+## GenerateCoords(ref int row, ref int column) 
 GenerateCoords will call upon the right methods to generate the appropriate 
 shooting coordinates
+
 ## * TargetCoords(ref int row, ref int column) 
 TargetCoords is used when a ship has been hit and it will try and destroy this ship 
+
 ## * SearchCoords(ref int row, ref int column) 
-SearchCoords will randomly generate shots within the grid if its not hit that tile 
-already 
-## * ProcessShot(int row, int col, AttackResult result) 
+SearchCoords will randomly generate shots within the grid if its not hit that tile already 
+
+## ProcessShot(int row, int col, AttackResult result) 
 ProcessShot is able to process each shot that is made and call the right methods 
-Belongingto that shot. For example, if its a miss = do nothing, if it's a hit = process that hit location 
-•	ProcessDestroy(int row, int col, Ship ship) 
+Belonging to that shot. For example, if its a miss = do nothing, if it's a hit = process that hit location 
+
+## ProcessDestroy(int row, int col, Ship ship) 
 ProcessDetroy is able to process the destroyed ships targets and remove _LastHit 
 targets.will also call RemoveShotsAround to remove targets that it was going to shoot
-•	RemoveShotsAround(Location toRemove) 
-RemoveShotsAround will remove targets that belong to the destroyed shipChecking the source of the targets belongs to the destroyed ship. If they don't put them on a 
-stack. clear the targets stack and move all the targets that still need to be shot atback onto the targets stack 
-•	ProcessHit(int row, int col) 
+
+## RemoveShotsAround(Location toRemove) 
+RemoveShotsAround will remove targets that belong to the destroyed shipChecking the source of the targets belongs to the destroyed ship. If they don't put them on a stack. Clear the targets stack and move all the targets that still need to be shot at back onto the targets stack.
+
+## ProcessHit(int row, int col) 
 ProcessHit gets the last hit location coordinates and will ask AddTarget to create targets around that location by calling the method four times each time with a new location around the last hit location. It will then set the state of the AI and if it's not Searching or targetingShip then start ReOrderTargets. 
 
-
-•	ReOrderTargets() 
+## ReOrderTargets() 
 ReOrderTargets will optimise the targeting by reorderin the stack that the targets are in.By putting the most important targets at the top they are the ones that will be shot at first. 
-•	MoveToTopOfStack(int row, int column) 
+
+## MoveToTopOfStack(int row, int column) 
 MoveToTopOfStack will re-order the stack by checkin the coordinates of each target. If they have the right column or row values it will be moved to the _Match stack else
 put it on the _NoMatch stack. Then move all the targets from the _NoMatch stack 
 back on .
