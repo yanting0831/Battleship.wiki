@@ -1,29 +1,29 @@
 ## * AIHardPlayer.cs 
      AIHardPlayer : AIPlayer 
      AIHardPlayer is a type of player. This AI will know directions of ships. When it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
-•	Target 
-o	Target allows the AI to know more things, for example the source of a shot target 
 
-•	Location ShotAt 
+## * Target 
+     Target allows the AI to know more things, for example the source of a shot target 
+## * Location ShotAt 
 The target shot at.
-•	Location Source 
+## * Location Source 
 The source that added this location as a target.
-•	bool SameRow 
+## * bool SameRow 
 If source shot and shootat shot are on the same row then give a boolean true 
-•	bool SameColumn 
+## * bool SameColumn 
 If source shot and shootat shot are on the same column then give a boolean true
-•	enum AIStates 
-Private enumarator for AI states. currently there are two states, the AI can be 
+## * enum AIStates 
+## * Private enumarator for AI states. currently there are two states, the AI can be 
 searching for a ship, or if it has found a ship it will target the same ship
-•	GenerateCoords(ref int row, ref int column) 
+## * GenerateCoords(ref int row, ref int column) 
 GenerateCoords will call upon the right methods to generate the appropriate 
 shooting coordinates
-•	TargetCoords(ref int row, ref int column) 
+## * TargetCoords(ref int row, ref int column) 
 TargetCoords is used when a ship has been hit and it will try and destroy this ship 
-•	SearchCoords(ref int row, ref int column) 
+## * SearchCoords(ref int row, ref int column) 
 SearchCoords will randomly generate shots within the grid if its not hit that tile 
 already 
-•	ProcessShot(int row, int col, AttackResult result) 
+## * ProcessShot(int row, int col, AttackResult result) 
 ProcessShot is able to process each shot that is made and call the right methods 
 Belongingto that shot. For example, if its a miss = do nothing, if it's a hit = process that hit location 
 •	ProcessDestroy(int row, int col, Ship ship) 
