@@ -216,7 +216,7 @@ Sets the difficulty for the next level of the game.
 ### LoadResources()
 The Resources Class stores all of the Games Media Resources, such as Sounds, Music.
 
-##GameState.cs
+## GameState.cs
 ### enum GameState
 The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
 
