@@ -12,3 +12,7 @@
 
 ## 5. User input for score recording
 - Prompt user to input more than 3 character when their score.
+
+## 6. 
+
+## 7. 
