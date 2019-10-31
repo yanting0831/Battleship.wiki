@@ -11,4 +11,7 @@
 - The menu and score font is changed to be more visible and attractive.
 
 ## 5. Add rules/game guide to the game screen
-- Game guide is added to the home screen of the game.
+- Game guide is added to the home screen of the game.\
+
+## 6. Improve the AI thinking time
+- AI reacts faster when playing the game.
