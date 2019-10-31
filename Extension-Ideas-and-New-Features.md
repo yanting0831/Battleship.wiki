@@ -13,6 +13,6 @@
 ## 5. User input for score recording
 - Prompt user to input more than 3 character when their score.
 
-## 6. 
+## 6. Change font size and font color
 
-## 7. 
+## 7. Add rules/game guide to the game screen
