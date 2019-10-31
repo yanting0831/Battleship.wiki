@@ -7,12 +7,8 @@
 ## 3. Background of the game could be change into something brighter
 - The background of the game is suggested to be more attractive and not dull, as players might get bored and no interest to play the game.
 
-## 4. Implements attractive and relaxing background music
--  The game could be implemented with attractive background music that suits specific phase of the game.
+## 4. Change font size and font color
+- The menu and score font is changed to be more visible and attractive.
 
-## 5. User input for score recording
-- Prompt user to input more than 3 character when their score.
-
-## 6. Change font size and font color
-
-## 7. Add rules/game guide to the game screen
+## 5. Add rules/game guide to the game screen
+- Game guide is added to the home screen of the game.
